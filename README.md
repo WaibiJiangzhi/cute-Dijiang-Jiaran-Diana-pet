@@ -6,7 +6,7 @@
 
 ## 📦 文件说明
 
-本项目zip里面主要包含两个桌宠文件，下载后解压到C:\Users\Administrator\.codex\pets下面即可（注意要有母文件夹“dijiang”）：
+本项目里面主要包含两个桌宠文件，下载后解压到C:\Users\你的用户名\.codex\pets\dijiang下面即可（注意要有母文件夹“dijiang”）：
 
 ```text
 dijiang/

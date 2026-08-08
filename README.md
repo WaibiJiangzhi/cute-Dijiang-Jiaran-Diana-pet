@@ -4,13 +4,9 @@
 
 帝江然然可爱捏~ ✨
 
-<p align="center">
-  <img src="./spritesheet.webp" width="600" alt="帝江嘉然桌宠 Spritesheet">
-</p>
-
 ## 📦 文件说明
 
-本项目主要包含两个桌宠文件：
+本项目zip里面主要包含两个桌宠文件，下载后解压到C:\Users\Administrator\.codex\pets下面即可（注意要有母文件夹“dijiang”）：
 
 ```text
 dijiang/
